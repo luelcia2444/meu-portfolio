@@ -1,4 +1,4 @@
-# Olá, eu sou a Luelcia das Neves 👋
+foto](https://github.com/luelcia2444.png)# Olá, eu sou a Luelcia das Neves 👋
 
 Bem-vinda ao meu portfólio!
 
