@@ -4,7 +4,8 @@
 Bem-vinda ao meu portfólio!
 
 ## Sobre mim
-Sou estudante e estou a aprender a criar sites e projetos no GitHub. Gosto de aprender coisas novas e transformar ideias em realidade.
+Desenvolvedora de software/ Criadora de websites para empresas.
+Ajudo empresas a terem presença online com sites bonitos, rápidos e funcionais.
 
 ## O que eu sei fazer
 - Criar páginas web
